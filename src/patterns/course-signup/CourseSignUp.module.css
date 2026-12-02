@@ -1,0 +1,85 @@
+/*
+ * Layout for the course sign-up prototype. Components own their insides; each
+ * class here is one named layout frame (docs/layout.md: layout words and page
+ * anatomy). Semantic tokens only, and type is always a whole text style.
+ */
+
+/* "Split · space/5 — Top bar": wordmark left, sign-in right. */
+.topBar {
+  justify-content: space-between;
+}
+
+.wordmark {
+  font-family: var(--sds-typography-heading-md-font-family);
+  font-size: var(--sds-typography-heading-md-font-size);
+  font-weight: var(--sds-typography-heading-md-font-weight);
+  line-height: var(--sds-typography-heading-md-line-height);
+  letter-spacing: var(--sds-typography-heading-md-letter-spacing);
+  text-transform: var(--sds-typography-heading-md-text-transform);
+  color: var(--sds-color-content-default);
+  white-space: nowrap;
+}
+
+/* "Stack · space/2 — Page header". */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-space-2);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--sds-typography-heading-xl-font-family);
+  font-size: var(--sds-typography-heading-xl-font-size);
+  font-weight: var(--sds-typography-heading-xl-font-weight);
+  line-height: var(--sds-typography-heading-xl-line-height);
+  letter-spacing: var(--sds-typography-heading-xl-letter-spacing);
+  text-transform: var(--sds-typography-heading-xl-text-transform);
+  color: var(--sds-color-content-default);
+}
+
+.lead {
+  margin: 0;
+  max-width: 40rem;
+  font-family: var(--sds-typography-body-md-font-family);
+  font-size: var(--sds-typography-body-md-font-size);
+  font-weight: var(--sds-typography-body-md-font-weight);
+  line-height: var(--sds-typography-body-md-line-height);
+  letter-spacing: var(--sds-typography-body-md-letter-spacing);
+  text-transform: var(--sds-typography-body-md-text-transform);
+  color: var(--sds-color-content-muted);
+}
+
+/* "Cluster · space/2 — Badges". */
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sds-space-2);
+}
+
+/* "Columns · space/8": the form grows, the aside is 320px. */
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20rem;
+  gap: var(--sds-space-8);
+  align-items: start;
+}
+
+/* "Stack · space/4 — Section": a heading-lg title, then its content. */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-space-4);
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--sds-typography-heading-lg-font-family);
+  font-size: var(--sds-typography-heading-lg-font-size);
+  font-weight: var(--sds-typography-heading-lg-font-weight);
+  line-height: var(--sds-typography-heading-lg-line-height);
+  letter-spacing: var(--sds-typography-heading-lg-letter-spacing);
+  text-transform: var(--sds-typography-heading-lg-text-transform);
+  color: var(--sds-color-content-default);
+}
